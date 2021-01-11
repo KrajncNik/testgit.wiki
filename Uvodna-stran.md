@@ -1,1 +1,1 @@
-Welcome to the testgit wiki!
+Dobrodošli na testgit repozitorij!
