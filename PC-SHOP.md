@@ -1,0 +1,7 @@
+# Dobrodošli na domači strani PC SHOP-a!
+## Kaj je PC SHOP?
+PC SHOP je spletna trgovina za nakup prenosnih računalnikov. Ponujamo različne vrste prenosnih računalnikov, od malo slabših do malo boljših. Pri naročanju izdelkov na dom je na spletni strani uporabniku razumljiva in prijazna stran za oddajo naročila. PC SHOP spletna trgovina je enostavna za uporabo, ki kupcu ponudi vse kar rabi za nakup prenosnega računalnika.
+## Izbira prenosnega računalnika
+Pri izbiri prenosnega računalnika imajo uporabniki veliko možnosti za filtriranje. Lahko iščejo po procesorjih, grafičnih karticah, velikosti pomnilnika, velikosti diska itd. Pri vsakem prenosnem računalniku so zapisane vse potrebne informacije v zvezi z lastnostmi, nakupom in dobavo računalnika. Posebnost spletne strani je ta, da lahko uporabnik izbrani izdelek označi kot priljubljenega ter ga čez nekaj časa lahko takoj najde med svojimi priljubljenimi izdelki, brez razmišljanja o imenu/nazivu računalnika in podobnem.
+## Dostava
+Pri podrobnostih naročila ima uporabnik vse potrebne podatke o vseh izdelkih, ki jih želi kupiti. Za učinkovito dostavo izdelkov je potrebna izpolnitev nekaterih obveznih polj, kot so ime, priimek in naslov. Na naši spletni strani so na voljo kuponi, ki jih uporabniki dobijo ob določenih nakupih oziroma vrednosti nakupa. Pri nas se lahko kupuje ali s kreditno kartico, PayPal računom ali pa preprosto s plačilom po povzetju.
